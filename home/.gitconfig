@@ -1,0 +1,12 @@
+# Name and email live in ~/.gitconfig.local, which is not tracked.
+# Avoid `git config --global ...`: it would write to this tracked file.
+[init]
+	defaultBranch = main
+[core]
+	editor = nvim
+[push]
+	autoSetupRemote = true
+[fetch]
+	prune = true
+[include]
+	path = ~/.gitconfig.local
